@@ -1,55 +1,45 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.0.0 (initial version)
+- Added sections: All principles and sections based on user input
+- Templates requiring updates:
+  - ✅ .specify/templates/plan-template.md - Constitution Check section will now reference new principles
+  - ✅ .specify/templates/spec-template.md - Should align with new principles
+  - ✅ .specify/templates/tasks-template.md - Task categorization should reflect new principles
+- Follow-up TODOs: RATIFICATION_DATE still needs to be determined
+-->
+# The evolution of TODO - Phase I: Todo In-Memory Python Console App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-driven development for iterative refinement
+All development follows spec-driven methodology with iterative refinement and traceability to specifications
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clean, maintainable Python code adhering to PEP 8 and best practices
+Code must adhere to PEP 8 standards, be modular with clear docstrings, and follow Python best practices
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### AI-assisted coding with traceability to specifications
+All AI-assisted development must reference specifications and maintain traceability through CLAUDE.md documentation
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### MVP focus on essential features without over-engineering
+Focus on implementing exactly the 5 Basic Level features (Add, Delete, Update, View, Mark Complete) without unnecessary complexity
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Modularity for future evolution
+Code structure must be modular to support future phases (e.g., persistence layer in later phases)
 
-### [PRINCIPLE_6_NAME]
+### Error handling and graceful input management
+All features must handle invalid inputs/IDs gracefully without crashing the application
 
+## Technology and Storage Constraints
 
-[PRINCIPLE__DESCRIPTION]
+Technology: UV for env management, Python 3.13+, Claude Code/Qwen, Spec-Kit Plus. Storage: In-memory only (e.g., list/dict); no files/DB
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development and Testing Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Repository organization: /src for code, specs history for versioned spec files, README.md for setup/run instructions. Testing: Manual verification of all 5 features; no automated tests required for Phase I
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All features must align with initial specs and be demo-able in console. Code structure: Modular with clear docstrings. Repository: GitHub with Constitution file, specs history, /src, README.md, CLAUDE.md. Demo: Console app running with sample interactions
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): Original adoption date to be determined | **Last Amended**: 2026-01-02

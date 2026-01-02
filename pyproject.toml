@@ -1,0 +1,23 @@
+[project]
+name = "todo-in-memory-app"
+version = "0.1.0"
+description = "A simple in-memory todo console application"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    {name = "Abdullah Nisar", email = "abdullah.nisar@example.com"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+todo-app = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
